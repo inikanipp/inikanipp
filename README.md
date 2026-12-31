@@ -13,6 +13,7 @@
   <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=500&size=32&duration=4000&pause=1000&color=000000&center=true&vCenter=true&width=700&height=70&lines=Hi+Everyone!%F0%9F%91%8B;+I'm+Muhammad+Maulana+Khanif!" alt="Gambar sesuai tema" />
 </picture>
 </h3>
+
 <h1>About Me</h1>
 
 <img align="right" width="300px" src="https://i.pinimg.com/originals/1c/07/97/1c0797d3bee19d5a996bd60589f03577.gif" />
@@ -48,7 +49,6 @@
 ![Celery](https://img.shields.io/badge/celery-%2337814A.svg?style=for-the-badge&logo=celery&logoColor=white)
 ![Redis](https://img.shields.io/badge/redis-%23DD0031.svg?style=for-the-badge&logo=redis&logoColor=white)
 ![MinIO](https://img.shields.io/badge/MinIO-C72E49?style=for-the-badge&logo=minio&logoColor=white)
-![NestJS](https://img.shields.io/badge/nestjs-%23E0234E.svg?style=for-the-badge&logo=nestjs&logoColor=white) 
 ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white) 
 ![Bootstrap](https://img.shields.io/badge/bootstrap-%238511FA.svg?style=for-the-badge&logo=bootstrap&logoColor=white) 
 ![TailwindCSS](https://img.shields.io/badge/tailwindcss-%2338B2AC.svg?style=for-the-badge&logo=tailwind-css&logoColor=white) 
@@ -65,35 +65,21 @@
 
 </div>
 
-<h2 align="center"> 📊 GitHub Stats: </h2>
-<div align="center">
-<table>
-  <tr>
-    <td>
-      <img src="https://github-readme-stats.vercel.app/api?username=inikanipp&theme=dark&hide_border=false&include_all_commits=false&count_private=false" alt="Quote">
-    </td>
-    <td>
-        <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=inikanipp&theme=dark&hide_border=false&include_all_commits=false&count_private=false&layout=compact">
-    </td>
-  </tr>
-</table>
-</div>
+<h2 align="center"> 📊 GitHub Stats </h2>
 
-<div align="center">
-  
-<h2> 🔝 Top Contributed Repo &emsp;&emsp; &emsp;&emsp; &emsp;&emsp; ✍️ I'm Listening To</h2>
+<p align="center">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=inikanipp&theme=github_dark" alt="GitHub Stats" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=inikanipp&theme=github_dark" alt="Top Languages" />
+</p>
 
-<table>
-  <tr>
-    <td>
-      <img src="https://github-contributor-stats.vercel.app/api?username=inikanipp&limit=5&theme=dark&combine_all_yearly_contributions=true" alt="Quote">
-    </td>
-    <td>
-      <a href="https://github.com/kittinan/spotify-github-profile">
-        <img src="https://spotify-github-profile.kittinanx.com/api/view?uid=31442su2rsqsj6xhnd2ffdtjeury&cover_image=true&theme=novatorem&show_offline=false&background_color=121212&interchange=false&bar_color=2ecbff&bar_color_cover=false" alt="Spotify Profile">
-      </a>
-    </td>
-  </tr>
-</table>
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=inikanipp&theme=dark&hide_border=false" alt="GitHub Streak" />
+</p>
 
-</div>
+<h2 align="center"> 🎧 I'm Listening To </h2>
+
+<p align="center">
+  <a href="https://github.com/kittinan/spotify-github-profile">
+    <img src="https://spotify-github-profile.kittinanx.com/api/view?uid=31442su2rsqsj6xhnd2ffdtjeury&cover_image=true&theme=novatorem&show_offline=true&background_color=121212&interchange=false&bar_color=2ecbff&bar_color_cover=false" alt="Spotify Profile" />
+  </a>
+</p>
