@@ -20,11 +20,11 @@
 
 🎓 I’m an **Undergraduate Student**, completing my **Final Project (Thesis)** this year
 
-🌱 I’m currently learning **Python and SQL**
+🌱 I’m currently learning **Nest.js**
 
 📫 How to reach me **anieplana@gmail.com**
 
-⚡ Fun fact **I am Batman**
+⚡ Fun fact **I am .....**
 <br>
 <br>
 <br>
